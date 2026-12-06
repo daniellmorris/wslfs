@@ -1,3 +1,5 @@
+this is long depreciated and was only for wsl v1
+
 ## WSLFS - Windows Subsystem for Linux File System (For Linux)
 
 The purpose of this repository is to create a file system for linux 
